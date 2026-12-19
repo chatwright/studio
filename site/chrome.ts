@@ -182,7 +182,7 @@ export function renderFooter(extraFooterHtml?: string): string {
     `<a href="/about/tech-stack/">Tech stack</a>` +
     `<a href="https://github.com/chatwright/recipes">chatwright/recipes</a>` +
     `<a href="https://github.com/chatwright/runtime-ts">chatwright/runtime-ts</a>` +
-    `<a href="https://specscore.md/">Developed spec-first with SpecScore</a>` +
+    `<a href="https://specscore.org/">Developed spec-first with SpecScore</a>` +
     `<a href="https://sneat.dev/">Explore sneat.dev →</a>` +
     `</nav>` +
     `</div>${extraMarkup}</footer>` +
